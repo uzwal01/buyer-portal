@@ -6,6 +6,8 @@ import cors from 'cors';
 import authRoutes from './routes/authRoutes.js';
 import userRoutes from './routes/userRoutes.js';
 import favouriteRoutes from './routes/favouriteRoutes.js';
+import propertyRoutes from './routes/propertyRoutes.js';
+
 
 dotenv.config();
 
@@ -21,7 +23,7 @@ app.use('/api/users', userRoutes);
 
 app.use('/api/favourites', favouriteRoutes);
 
-
+app.use('/api/properties', propertyRoutes);
 
 app.listen(process.env.PORT, () => {
     console.log(`Server running on port ${process.env.PORT}`);
