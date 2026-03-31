@@ -4,7 +4,7 @@ import Property from '../models/Property.js';
 
 export const getFavourites = async (req, res) => {
     try {
-        const user = await User.findById(req.user.userId).populate('favourites');
+        const user = await User.findById(req.user.id).populate('favourites');
 
         if (!user) {
             return res.status(404).json({
@@ -12,7 +12,7 @@ export const getFavourites = async (req, res) => {
             });
         }
 
-        res.status(200).json({ favourites: user.favourites });
+        res.status(200).json( user.favourites );
 
     }
     catch (error) {
