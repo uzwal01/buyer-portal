@@ -127,3 +127,12 @@ Running `node seed.js` clears existing properties and inserts 9 sample listings 
 - Passwords are hashed with bcryptjs before storage — plain text passwords are never saved
 - JWT tokens expire after 1 day
 - All favourite routes are scoped to the authenticated user — users cannot access or modify each other's favourites
+
+
+## ScreenShots
+
+- Dashboard:
+![alt text](./frontend/images/dashboard.png)
+
+- Login/Register
+![alt text](./frontend/images/login-register.png)
